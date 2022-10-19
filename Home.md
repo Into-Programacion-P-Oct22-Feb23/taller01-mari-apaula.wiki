@@ -22,12 +22,26 @@
 
 ![imagen](https://user-images.githubusercontent.com/115791033/196571468-d7595e12-7642-4b8c-9565-762480e2c0dc.png)
 
-> 3° Paso:`Entar a **Java SE 17 Archive Downloads - Oracle**.`
+> 3° Paso:`Entar a **Java SE 17 Archive Downloads - Oracle** .`
 
 ![imagen](https://user-images.githubusercontent.com/115791033/196572109-8dfb55c5-338c-4477-9ad1-7f56cde4f0c2.png)
 
 > 4° Paso:`Descargar la versión acorde al computador que tenga`
 (64 bites comúnmente)
+
+
+
+
+
+
+
+
+### Descargar Apache NetBeans
+
+> 1º Paso: `Entrar en un navegador y buscar NetBeans version 15.`
+
+
+
 
 
 
