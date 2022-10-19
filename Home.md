@@ -22,7 +22,7 @@
 
 ![imagen](https://user-images.githubusercontent.com/115791033/196571468-d7595e12-7642-4b8c-9565-762480e2c0dc.png)
 
-> 3° Paso:`Entar a **Java SE 17 Archive Downloads - Oracle** .`
+> 3° Paso:`Entar a Java SE 17 Archive Downloads - Oracle.`
 
 ![imagen](https://user-images.githubusercontent.com/115791033/196572109-8dfb55c5-338c-4477-9ad1-7f56cde4f0c2.png)
 
@@ -39,6 +39,19 @@
 ### Descargar Apache NetBeans
 
 > 1º Paso: `Entrar en un navegador y buscar NetBeans version 15.`
+
+![imagen](https://user-images.githubusercontent.com/115791033/196577534-e5111986-dc05-4235-af0e-968ca3b263cb.png)
+
+> 2º Paso:`Abrir y descargar Apache-NetBeans-15-bin-windows-x64.exe`
+
+
+
+### Descargar Python
+
+> 1º Paso: `Abrir un navegador y buscar python version`
+
+ 
+
 
 
 
