@@ -55,6 +55,20 @@
 
 > 3° Paso: `Ejecutar el programa`
 
+![image](https://user-images.githubusercontent.com/115791033/196585284-4a452e93-45d6-4d49-8e5d-72ad8d4f7be6.png)
+
+![image](https://user-images.githubusercontent.com/115791033/196585328-88e30990-a5fa-43a6-a80e-dfa59a55d70a.png)
+
+> 4° Paso: `Retirar el visto en esta casilla`
+
+![image](https://user-images.githubusercontent.com/115791033/196585460-4d55ba14-58d4-410e-9cc4-eee3634ddc12.png)
+
+5° Paso: `Proceder a aceptar el resto de las ventanas`
+
+![image](https://user-images.githubusercontent.com/115791033/196585647-0526385e-907b-4384-8387-d85a620005b4.png)
+
+![image](https://user-images.githubusercontent.com/115791033/196586036-79936eb6-c45d-478a-b18f-a2577ecc2ef7.png)
+
 
 
 ### Descargar Python
@@ -76,9 +90,9 @@
 
 > 4° Paso: `Abrir el programa y aceptar las diferentes ventanas` 
 
-![image](https://user-images.githubusercontent.com/115791033/196583445-6108ffaa-8d01-4aae-baf7-e73807ea3a0a.png)
+![image](https://user-images.githubusercontent.com/115791033/196584917-8d59f891-7b12-4374-ac5c-714ed9857c24.png)
 
-![image](https://user-images.githubusercontent.com/115791033/196583469-b70bc9b2-1d29-47d3-8c91-04f05d53f157.png)
+![image](https://user-images.githubusercontent.com/115791033/196584941-c33bba7a-75b7-44de-84c1-cf5fc91dc75a.png)
 
 
 
